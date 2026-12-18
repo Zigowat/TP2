@@ -1,4 +1,4 @@
-x = int(input("donner moi le nombre: "))
+x = int(input("donnez moi le nombre: "))
 if x%2==0:
     print('le nombre est pair')
 else:
