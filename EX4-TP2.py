@@ -3,4 +3,4 @@ a = 2026 - a
 if a >= 18 :
     print("vous étes un Personne majeure")
 else :
-    print("vous étes un Personne méneure")
+    print("vous étes un Personne mineure")
