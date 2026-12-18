@@ -1,7 +1,7 @@
 
-a = float(input(" donner la valeur de a : "))
-b = float(input(" donner la valeur de b : "))
-c = float(input(" donner la valeur de c : "))
+a = float(input(" donnez la valeur de a : "))
+b = float(input(" donnez la valeur de b : "))
+c = float(input(" donnez la valeur de c : "))
 if a == 0 and b == 0 and c == 0:
         print("la solution de l'équation est tout les nombres réeles")
 
