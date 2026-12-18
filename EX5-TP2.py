@@ -1,4 +1,4 @@
-n = float(input(" donner moi votre note : "))
+n = float(input(" donnez moi votre note : "))
 if 0 <= n <= 20:
     print("merci")
 else:
