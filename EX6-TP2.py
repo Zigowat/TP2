@@ -1,5 +1,5 @@
-A = int(input("donner moi la valeur de A : "))
-B = int(input("donner moi la valeur de B :"))
+A = int(input("donnez moi la valeur de A : "))
+B = int(input("donnez moi la valeur de B :"))
 if A > 0 and B > 0 :
     s = A % B 
     if  s == 0 : 
